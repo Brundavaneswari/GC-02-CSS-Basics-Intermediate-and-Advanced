@@ -1,0 +1,56 @@
+/* Stats Section */
+.stats-section {
+  background-color: #aee6de;
+  padding: 60px 20px;
+  overflow-x: auto;   /* Allows scroll if screen is too small */
+}
+
+.stats-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  flex-wrap: nowrap;   /* ✅ FORCE ONE LINE */
+  gap: 20px;
+}
+
+/* Single Stat Card */
+.stat-item {
+  width: 25%;          /* ✅ Equal width in one row */
+  min-width: 220px;   /* ✅ Prevents breaking */
+  transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-8px);
+}
+
+/* Icon Circle */
+.stat-icon {
+  width: 70px;
+  height: 70px;
+  background-color: #f0547d;
+  border-radius: 50%;
+  margin: 0 auto 14px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 28px;
+}
+
+/* Number */
+.stat-item h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #4b4b63;
+  margin-bottom: 6px;
+}
+
+/* Label */
+.stat-item p {
+  font-size: 14px;
+  color: #4b4b63;
+}

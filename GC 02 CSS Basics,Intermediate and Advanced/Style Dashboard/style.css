@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #dcdcdc;
+    padding: 30px;
+}
+
+/* Dashboard Grid */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+/* Card Style */
+.card {
+    background: #f5f5f5;
+    border-radius: 12px;
+    padding: 20px 25px;
+    height: 150px;
+    position: relative;
+    overflow: hidden;
+    border-left: 5px solid #000;
+}
+
+/* Colored left borders */
+.blue { border-color: #384bdd; }
+.teal { border-color: #27a1a6; }
+.green { border-color: #2b7a3d; }
+.orange { border-color: #d28627; }
+
+/* Titles */
+.card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+/* Big numbers */
+.card .value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* Background icons */
+.card img {
+    width: 120px;
+    position: absolute;
+    right: -10px;
+    bottom: -10px;
+    opacity: 0.18;
+}

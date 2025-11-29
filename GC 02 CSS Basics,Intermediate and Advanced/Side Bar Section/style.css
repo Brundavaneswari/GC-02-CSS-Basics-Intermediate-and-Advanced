@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+}
+
+/* Sidebar Container */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #1b1b1b;
+    color: white;
+    padding-top: 10px;
+}
+
+/* Header */
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #1f1f1f;
+}
+
+.sidebar-header h2 {
+    font-size: 22px;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Menu */
+.menu {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.menu li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    font-size: 15px;
+    border-bottom: 1px solid #323232;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu li i {
+    font-size: 18px;
+}
+
+/* Hover Effect */
+.menu li:hover {
+    background: #2a2a2a;
+}
+
+/* Active Item (Red Left Highlight) */
+.menu li.active {
+    background: #242424;
+    border-left: 4px solid #d94b45;
+    color: #d94b45;
+}
+
+.menu li.active i {
+    color: #d94b45;
+}

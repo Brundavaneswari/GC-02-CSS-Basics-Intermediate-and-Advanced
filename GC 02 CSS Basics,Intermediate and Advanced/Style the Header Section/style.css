@@ -1,0 +1,59 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Header Section */
+.hero {
+  background-color: #fff6da;   /* light cream background */
+  padding: 80px 100px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Text Wrapper */
+.hero-content {
+  max-width: 650px;
+}
+
+/* Main Heading */
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #4b4b63;  /* dark slate purple */
+  line-height: 1.3;
+  margin-bottom: 25px;
+}
+
+/* Highlighted Paragraph */
+.hero-content p {
+  font-size: 18px;
+  color: #f0547d;   /* pinkish red */
+  line-height: 1.6;
+  margin-bottom: 35px;
+  max-width: 600px;
+}
+
+/* Button */
+.hero-content .btn {
+  display: inline-block;
+  padding: 14px 34px;
+  background-color: #f0547d;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 30px;
+  box-shadow: 4px 4px 0px #f6d365; /* yellow shadow effect */
+  transition: all 0.2s ease;
+}
+
+/* Button Hover */
+.hero-content .btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #f6d365;
+}
